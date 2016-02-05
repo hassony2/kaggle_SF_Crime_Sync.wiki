@@ -3,7 +3,18 @@
 
 <a name="prerequisites" />
 ##Prerequisites 
+Jupyter installed
 
+Python librairies used : 
++ numpy
++ scipy
++ sklearn
++ matplotlib
++ pandas
++ gzip 
++ re
++ pydot
++ time
 <a name="first" />
 ##First Steps
 You first need to decompress the data.zip to the existing data folder in order to execute the code
