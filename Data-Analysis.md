@@ -1,5 +1,5 @@
 
-We went through the following steps : 
+In order to provide a submission to the challenge, we went through the following steps : 
 
 1. Data preparation
     + Data cleaning : detection and deletion of (the few) outliers
