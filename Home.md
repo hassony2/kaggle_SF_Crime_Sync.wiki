@@ -1,7 +1,11 @@
 Kaggle competition : San Fransisco Crime
 ========================================
 
-What is kaggle_SF_Crime ?
+##What is kaggle_SF_Crime ?
+
+This repository contains the files that were used for 
+##What did we learn ?
+##Path for improvement 
 
 Class project for Kaggle SF Crime competition
 
