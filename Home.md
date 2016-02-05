@@ -14,8 +14,12 @@ The original data used for the project can also be found and downloaded from the
 
 This repository contains the data, the code that was used for that data analysis and graphs that were created during the first stages of data analysis.
 
+We participated in the challenge as a team with [pierrestock](https://github.com/pierrestock/), who pubished his analysis with the K-neirest neighbours method [here](https://github.com/pierrestock/sklearn_project).
+
+
 <a name="learn" />
 ##What did we learn ?
+
 
 ##Path for improvement 
 
