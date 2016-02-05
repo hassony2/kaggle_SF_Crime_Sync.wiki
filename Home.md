@@ -2,7 +2,7 @@ Kaggle competition : San Fransisco Crime
 ========================================
 
 1. <a href=#what> What is kaggle_SF_Crime ? </a>
-2. <a href=#learn> What did we use ? </a>
+2. <a href=#use> What did we use ? </a>
 
 <a name="what" />
 ##What is kaggle_SF_Crime ?
@@ -17,8 +17,8 @@ This repository contains the data, the code that was used for that data analysis
 We participated in the challenge as a team with [pierrestock](https://github.com/pierrestock/), who pubished his analysis with the K-neirest neighbours method [here](https://github.com/pierrestock/sklearn_project).
 
 
-<a name="learn" />
-##What did we learn ?
+<a name="use" />
+##What did we use ?
 
 We decided to split the work between Pierre and myself and I specifically focused on plot generation, SVM and Decision Trees, which allowed us to get a better understanding of those algorithms.
 
