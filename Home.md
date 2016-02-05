@@ -20,10 +20,20 @@ We participated in the challenge as a team with [pierrestock](https://github.com
 <a name="learn" />
 ##What did we learn ?
 
+We decided to split the work between Pierre and myself and I specifically focused on plot generation, SVM and Decision Trees. 
+
+We went through the following steps : 
+
++ Data preparation
+...Data cleaning : detection and deletion of (the few) outliers
+...Data transformation : extracted relevant time and space variables and translated them to usable format
++ Feature preparation
++ The plots allowed us to get a first understanding of the dataset
+
 
 ##Path for improvement 
 
-Class project for Kaggle SF Crime competition
+As a first project 
 
 You need to decompress the data.zip to the existing data folder in order to execute the code
 
