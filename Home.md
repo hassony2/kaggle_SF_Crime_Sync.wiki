@@ -24,7 +24,7 @@ We decided to split the work between Pierre and myself and I specifically focuse
 
 In the process we used for the first time iPython and Jupyter notebooks.
 
-We also became acquainted with python librairies, mainly matplotlib, pandas and sklearn.
+We also became acquainted with various python librairies such as matplotlib, pandas and sklearn.
 
 
 
