@@ -24,11 +24,12 @@ We decided to split the work between Pierre and myself and I specifically focuse
 
 We went through the following steps : 
 
-+ Data preparation
-...Data cleaning : detection and deletion of (the few) outliers
-...Data transformation : extracted relevant time and space variables and translated them to usable format
-+ Feature preparation
-+ The plots allowed us to get a first understanding of the dataset
+1. Data preparation
++ Data cleaning : detection and deletion of (the few) outliers
++ Data transformation : extracted relevant time and space variables and translated them to usable format
+
+2. Feature preparation
+ The plots allowed us to get a first understanding of the dataset
 
 
 ##Path for improvement 
