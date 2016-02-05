@@ -20,24 +20,13 @@ We participated in the challenge as a team with [pierrestock](https://github.com
 <a name="learn" />
 ##What did we learn ?
 
-We decided to split the work between Pierre and myself and I specifically focused on plot generation, SVM and Decision Trees. 
+We decided to split the work between Pierre and myself and I specifically focused on plot generation, SVM and Decision Trees, which allowed us to get a better understanding of those algorithms.
+
+In the process we used for the first time iPython and Jupyter notebooks.
+
+We also became acquainted with python librairies, mainly matplotlib, pandas and sklearn.
 
 
-
-##Path for improvement 
-
-As a first project 
-
-You need to decompress the data.zip to the existing data folder in order to execute the code
-
-To follow the unraveling of the project's development the logical jupyter notebooks reading order is :
-
-Average Prediction Classifier
-ML plot
-ML Decision Tree Feature Selection
-ML Decision Tree Criterion Selection
-ML Decision Tree Calibration Comparison
-ML Decision SVM
 
 
 
