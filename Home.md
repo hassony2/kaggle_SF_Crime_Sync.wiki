@@ -3,6 +3,7 @@ Kaggle competition : San Fransisco Crime
 
 ##What is kaggle_SF_Crime ?
 
+As a part of a Machine Learning class at École Centrale Paris, with pierre I took part in a Kaggle Challenge that focused on predicting the type of Crime from given information on the time and place the crime took place. You can find the full description of the challenge [on the dedicated kaggle page](https://www.kaggle.com/c/sf-crime)
 This repository contains the files that were used for 
 ##What did we learn ?
 ##Path for improvement 
