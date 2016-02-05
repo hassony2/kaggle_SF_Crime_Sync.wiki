@@ -2,7 +2,7 @@ Kaggle competition : San Fransisco Crime
 ========================================
 
 1. <a href=#what> What is kaggle_SF_Crime ? </a>
-2. <a href=#learn> What did we learn ? </a>
+2. <a href=#learn> What did we use ? </a>
 
 <a name="what" />
 ##What is kaggle_SF_Crime ?
